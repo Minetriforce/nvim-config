@@ -9,7 +9,7 @@ return {
         "williamboman/mason-lspconfig.nvim", -- setup des lsp qui n'ont pas de config
         config = function()
             require("mason-lspconfig").setup({
-                ensure_installed = { "lua_ls", "pyright", "marksman", "bashls", "clangd" }
+                ensure_installed = { "lua_ls", "pyright", "marksman", "bashls", "clangd", "ts_ls", "cssls", "tailwindcss"}
             })
         end
     },
@@ -68,6 +68,12 @@ return {
                     }
                 }
             })
+
+            -- TypeScript
+            lspconfig.ts_ls.setup {
+                filetypes = { "typescript", "typescriptreact", "typescript.tsx" },
+                cmd = { "typescript-language-server", "--stdio" }
+            }
 
 
             -- Configuration pour Java (jdtls)
