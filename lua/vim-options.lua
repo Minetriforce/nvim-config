@@ -37,8 +37,8 @@ vim.keymap.set(
     '<C-c>', '"+y'
 )
 
--- Enleve le surlignage de la recherche
-vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>", { silent = true })
+-- Enleve le surlignage de la recherche (Marche pas)
+-- vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>", { silent = true })
 
 -- Permet de suppr le mot où on est en mode normal avec Ctrl + suppr
 vim.keymap.set("i", "<C-BS>", "<C-o>diw", { desc = "Delete inner word" })
